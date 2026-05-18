@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">South American food platter</title>
+  <desc id="desc">A platter of empanadas, arepas, beans, greens, and bright sauces.</desc>
+  <rect width="1200" height="800" fill="#edc46f"/>
+  <ellipse cx="600" cy="425" rx="390" ry="250" fill="#fff7ed"/>
+  <path d="M370 380c45-105 188-110 242-6-79 62-166 64-242 6z" fill="#f59e0b"/>
+  <path d="M605 514c47-103 190-104 242 2-80 61-167 61-242-2z" fill="#d97706"/>
+  <ellipse cx="495" cy="522" rx="115" ry="82" fill="#facc15"/>
+  <ellipse cx="725" cy="335" rx="122" ry="86" fill="#eab308"/>
+  <circle cx="610" cy="414" r="70" fill="#1f1712"/>
+  <g fill="#16a34a"><ellipse cx="415" cy="310" rx="58" ry="18" transform="rotate(-24 415 310)"/><ellipse cx="802" cy="462" rx="62" ry="18" transform="rotate(20 802 462)"/></g>
+  <g fill="#dc2626"><circle cx="484" cy="405" r="24"/><circle cx="720" cy="548" r="22"/></g>
+</svg>

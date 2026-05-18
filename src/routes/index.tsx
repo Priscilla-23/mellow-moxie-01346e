@@ -57,6 +57,9 @@ function HomePage() {
           <img
             src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80"
             alt="World foods"
+            onError={(event) => {
+              event.currentTarget.src = '/placeholder.png'
+            }}
             className="w-full h-full object-cover"
           />
           <div className="hero-overlay absolute inset-0" />

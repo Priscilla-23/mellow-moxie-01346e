@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Arepas</title>
+  <desc id="desc">Golden arepas with avocado, cheese, and black bean fillings.</desc>
+  <rect width="1200" height="800" fill="#f0c36b"/>
+  <circle cx="600" cy="420" r="310" fill="#fff7df"/>
+  <g>
+    <ellipse cx="470" cy="430" rx="155" ry="118" fill="#eab308"/>
+    <ellipse cx="470" cy="398" rx="150" ry="88" fill="#facc15"/>
+    <path d="M355 405c70 40 160 41 232 0" fill="none" stroke="#854d0e" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g>
+    <ellipse cx="710" cy="430" rx="160" ry="120" fill="#d97706"/>
+    <ellipse cx="710" cy="397" rx="152" ry="88" fill="#f59e0b"/>
+    <path d="M592 401c68 38 164 40 236 0" fill="none" stroke="#854d0e" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g fill="#14532d"><ellipse cx="668" cy="375" rx="55" ry="18" transform="rotate(-25 668 375)"/><ellipse cx="756" cy="374" rx="52" ry="18" transform="rotate(20 756 374)"/></g>
+  <rect x="408" y="348" width="118" height="30" rx="15" fill="#fff7ed" transform="rotate(-7 408 348)"/>
+  <g fill="#1f1712"><circle cx="727" cy="427" r="12"/><circle cx="771" cy="443" r="10"/><circle cx="690" cy="452" r="11"/></g>
+</svg>

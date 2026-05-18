@@ -18,6 +18,9 @@ export function ContinentCard({ name, slug, description, image, colour }: Props)
       <img
         src={image}
         alt={name}
+        onError={(event) => {
+          event.currentTarget.src = '/placeholder.png'
+        }}
         className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
       />
       <div className={`absolute inset-0 bg-gradient-to-t ${colour} opacity-70 group-hover:opacity-80 transition-opacity`} />

@@ -16,7 +16,14 @@ export function ContinentPage({ name, description, image, colour, recipes }: Pro
     <>
       {/* Hero banner */}
       <section className="relative h-72 sm:h-96 flex items-end overflow-hidden">
-        <img src={image} alt={name} className="absolute inset-0 w-full h-full object-cover" />
+        <img
+          src={image}
+          alt={name}
+          onError={(event) => {
+            event.currentTarget.src = '/placeholder.png'
+          }}
+          className="absolute inset-0 w-full h-full object-cover"
+        />
         <div className={`absolute inset-0 bg-gradient-to-t ${colour} opacity-75`} />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-10 w-full">
           <Link to="/" className="inline-flex items-center gap-1.5 text-white/80 hover:text-white text-sm mb-3 transition-colors">

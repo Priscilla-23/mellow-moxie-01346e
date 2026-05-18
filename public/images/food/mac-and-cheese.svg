@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Mac and cheese</title>
+  <desc id="desc">A baked dish of creamy macaroni and cheese with a golden breadcrumb top.</desc>
+  <rect width="1200" height="800" fill="#f3c56b"/>
+  <rect x="260" y="220" width="680" height="390" rx="56" fill="#7c2d12"/>
+  <rect x="305" y="260" width="590" height="300" rx="38" fill="#f59e0b"/>
+  <g fill="none" stroke="#fff7ad" stroke-width="36" stroke-linecap="round">
+    <path d="M388 358c46-48 114 47 160 0s116 47 164 0 104 47 150 0"/>
+    <path d="M386 456c46-48 116 47 162 0s116 47 164 0 104 47 150 0"/>
+  </g>
+  <g fill="#b45309" opacity=".7"><circle cx="452" cy="304" r="14"/><circle cx="622" cy="332" r="12"/><circle cx="782" cy="512" r="13"/><circle cx="526" cy="524" r="11"/></g>
+</svg>

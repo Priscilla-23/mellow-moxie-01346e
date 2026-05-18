@@ -22,6 +22,9 @@ export function RecipeCard({ recipe, saved = false, onToggleSave }: Props) {
         <img
           src={recipe.image}
           alt={recipe.name}
+          onError={(event) => {
+            event.currentTarget.src = '/placeholder.png'
+          }}
           className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
