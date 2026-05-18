@@ -79,6 +79,9 @@ function RecipePage() {
         <img
           src={recipe.image}
           alt={recipe.name}
+          onError={(event) => {
+            event.currentTarget.src = '/placeholder.png'
+          }}
           className="w-full h-72 sm:h-96 object-cover"
         />
         <button

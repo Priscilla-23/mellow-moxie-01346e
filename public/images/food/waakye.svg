@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Ghanaian waakye</title>
+  <desc id="desc">A food illustration of waakye rice and beans with egg, spaghetti, stew, and plantain.</desc>
+  <rect width="1200" height="800" fill="#f5c16c"/>
+  <circle cx="600" cy="410" r="300" fill="#fff7e6"/>
+  <path d="M376 302c106-118 365-110 454 14 80 112 6 277-143 323-161 50-355-22-382-158-11-58 12-127 71-179z" fill="#8b5e34"/>
+  <g fill="#4a2f1b"><circle cx="496" cy="365" r="13"/><circle cx="620" cy="405" r="13"/><circle cx="704" cy="498" r="12"/><circle cx="535" cy="540" r="12"/></g>
+  <g stroke="#facc15" stroke-width="18" stroke-linecap="round" fill="none"><path d="M382 530c72-44 160-45 242-20"/><path d="M415 570c82-34 174-32 262 0"/></g>
+  <circle cx="760" cy="332" r="76" fill="#fef3c7"/><circle cx="760" cy="332" r="38" fill="#f59e0b"/>
+  <path d="M405 332c45-29 107-18 137 26l-114 76c-31-44-68-73-23-102z" fill="#dc2626"/>
+  <g fill="#ca8a04"><ellipse cx="779" cy="517" rx="72" ry="34" transform="rotate(-22 779 517)"/><ellipse cx="843" cy="465" rx="70" ry="32" transform="rotate(18 843 465)"/></g>
+</svg>

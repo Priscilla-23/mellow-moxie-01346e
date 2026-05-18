@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Brazilian feijoada</title>
+  <desc id="desc">A bowl of black bean feijoada with rice, orange slices, greens, and sausage.</desc>
+  <rect width="1200" height="800" fill="#f7c879"/>
+  <circle cx="600" cy="420" r="305" fill="#fff7ed"/>
+  <circle cx="600" cy="420" r="238" fill="#1f1712"/>
+  <g fill="#3b2418"><circle cx="465" cy="405" r="22"/><circle cx="565" cy="500" r="20"/><circle cx="685" cy="365" r="24"/><circle cx="745" cy="500" r="21"/></g>
+  <g fill="#b45309"><ellipse cx="510" cy="330" rx="72" ry="34" transform="rotate(16 510 330)"/><ellipse cx="690" cy="475" rx="78" ry="35" transform="rotate(-18 690 475)"/></g>
+  <path d="M410 520c62-38 148-36 208 0-53 52-151 50-208 0z" fill="#fff7ed"/>
+  <g fill="#22c55e"><ellipse cx="790" cy="340" rx="68" ry="19" transform="rotate(-28 790 340)"/><ellipse cx="829" cy="390" rx="64" ry="18" transform="rotate(26 829 390)"/></g>
+  <path d="M766 557a74 74 0 1 0 92-116z" fill="#fb923c"/>
+  <path d="M793 529a38 38 0 1 0 47-60z" fill="#fed7aa"/>
+</svg>
