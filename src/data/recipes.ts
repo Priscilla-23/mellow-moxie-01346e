@@ -888,7 +888,7 @@ export const continents = [
   {
     name: 'Africa',
     slug: 'africa',
-    description: 'Discover the bold, vibrant flavours of the African continent — from the spiced stews of West Africa to the aromatic dishes of North and East Africa.',
+    description: 'Discover the bold, vibrant flavours of Africa through Ghanaian jollof rice, waakye, and fufu with light soup.',
     image: 'https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80',
     colour: 'from-orange-600 to-red-700',
   },
@@ -902,7 +902,7 @@ export const continents = [
   {
     name: 'Europe',
     slug: 'europe',
-    description: 'Explore the rich culinary traditions of Europe — rustic Italian pasta, vibrant Spanish paella, and timeless French classics.',
+    description: 'Explore the rich culinary traditions of Europe — from Roman spaghetti carbonara to vibrant Spanish paella and classic Italian pizza.',
     image: 'https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=800&q=80',
     colour: 'from-amber-600 to-yellow-700',
   },
@@ -916,14 +916,14 @@ export const continents = [
   {
     name: 'South America',
     slug: 'south-america',
-    description: 'Savour the passionate, hearty flavours of South America — from Argentine empanadas to Brazilian feijoada.',
+    description: 'Savour the passionate, hearty flavours of South America — from Brazilian feijoada to Colombian and Venezuelan arepas.',
     image: 'https://images.unsplash.com/photo-1599040695458-4e176c55217c?w=800&q=80',
     colour: 'from-green-600 to-emerald-700',
   },
   {
     name: 'Oceania',
     slug: 'oceania',
-    description: 'Taste the sunshine-filled cuisine of Oceania — from classic Australian meat pies to pavlova and lamingtons.',
+    description: 'Taste the sunshine-filled cuisine of Oceania — from Australian meat pies and pavlova to chocolate-coconut lamingtons.',
     image: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=80',
     colour: 'from-teal-600 to-cyan-700',
   },
