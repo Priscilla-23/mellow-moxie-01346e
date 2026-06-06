@@ -657,7 +657,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A hearty black bean stew with meat and rich flavour.',
     description:
       'Feijoada is Brazil\'s national dish — a deeply flavourful black bean stew slow-cooked with an assortment of pork and beef cuts, sausages, and smoked meats. It is traditionally served on Wednesdays and Saturdays in Rio de Janeiro, accompanied by white rice, farofa (toasted cassava flour), collard greens, and orange slices. A true labour of love.',
-    image: 'https://images.unsplash.com/photo-1546805973-a00f3e9bfeac?w=800&q=80',
+    image: '/images/recipes/feijoada.jpg',
     prepTime: '20 min',
     cookTime: '120 min',
     servings: 6,
@@ -705,7 +705,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A cornmeal flatbread that can be grilled, baked, or stuffed.',
     description:
       'Arepas are a cornerstone of Colombian and Venezuelan cuisine — thick, golden cornmeal rounds that can be grilled, baked, or fried. They are eaten at any time of day: plain with butter and cheese for breakfast, stuffed with avocado, black beans, and shredded chicken for lunch. Every family has their own beloved arepas recipe.',
-    image: 'https://images.unsplash.com/photo-1599040695458-4e176c55217c?w=800&q=80',
+    image: '/images/recipes/arepas.jpg',
     prepTime: '15 min',
     cookTime: '20 min',
     servings: 6,
@@ -842,7 +842,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'Soft sponge cake squares coated in chocolate and coconut.',
     description:
       'Lamingtons are Australia\'s most beloved baked treat — cubes of fluffy sponge cake dipped in a rich chocolate icing and rolled in desiccated coconut. They are found at every school fete, bakery, and afternoon tea table across Australia. Some versions are also filled with jam and cream for an extra indulgent treat.',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+    image: '/images/recipes/lamingtons.webp',
     prepTime: '40 min',
     cookTime: '25 min',
     servings: 16,
@@ -917,14 +917,14 @@ export const continents = [
     name: 'South America',
     slug: 'south-america',
     description: 'Savour the passionate, hearty flavours of South America — from Argentine empanadas to Brazilian feijoada.',
-    image: 'https://images.unsplash.com/photo-1599040695458-4e176c55217c?w=800&q=80',
+    image: '/images/recipes/arepas.jpg',
     colour: 'from-green-600 to-emerald-700',
   },
   {
     name: 'Oceania',
     slug: 'oceania',
     description: 'Taste the sunshine-filled cuisine of Oceania — from classic Australian meat pies to pavlova and lamingtons.',
-    image: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=80',
+    image: '/images/recipes/lamingtons.webp',
     colour: 'from-teal-600 to-cyan-700',
   },
 ]
