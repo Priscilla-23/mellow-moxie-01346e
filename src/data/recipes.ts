@@ -37,7 +37,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A rich and flavourful tomato-based rice dish loved across West Africa.',
     description:
       'Jollof Rice is one of the most iconic dishes in West Africa. This Ghanaian version features long-grain rice slow-cooked in a vibrant tomato and pepper base, infused with warming spices and rich stock. It is a centrepiece dish served at celebrations, family gatherings, and everyday meals alike.',
-    image: 'https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&q=80',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ghana%20Jollof%20Rice%20with%20Chicken.jpg?width=800',
     prepTime: '20 min',
     cookTime: '45 min',
     servings: 4,
@@ -86,7 +86,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A traditional Ghanaian rice and beans dish often served with stew, spaghetti, and side toppings.',
     description:
       'Waakye (pronounced "waa-che") is a beloved Ghanaian street food made by cooking rice and black-eyed beans together with dried millet or sorghum leaves, which give the dish its signature reddish-brown colour. Sold at roadside stalls from the early morning, it is a comforting, nutritious dish served with an array of accompaniments.',
-    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ghanaian%20Cuisine%2006%20-%20Waakye.jpg?width=800',
     prepTime: '10 min',
     cookTime: '60 min',
     servings: 4,
@@ -126,7 +126,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A comforting dish made with pounded cassava and plantain served with a spicy tomato-based soup.',
     description:
       'Fufu is a smooth, stretchy dough made by pounding boiled cassava and unripe plantain together until elastic. It is served with Light Soup — a bright, peppery tomato broth loaded with meat or fish. This is one of Ghana\'s most beloved traditional meals, eaten by hand and savoured slowly.',
-    image: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=800&q=80',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Fufu%20and%20light%20soup.jpg?width=800',
     prepTime: '30 min',
     cookTime: '60 min',
     servings: 4,
@@ -889,7 +889,7 @@ export const continents = [
     name: 'Africa',
     slug: 'africa',
     description: 'Discover the bold, vibrant flavours of the African continent — from the spiced stews of West Africa to the aromatic dishes of North and East Africa.',
-    image: 'https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80',
+    image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ghanaian%20Cuisine%2006%20-%20Waakye.jpg?width=800',
     colour: 'from-orange-600 to-red-700',
   },
   {
