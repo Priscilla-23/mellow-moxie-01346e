@@ -317,7 +317,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A creamy pasta dish made with eggs, cheese, and crispy bacon.',
     description:
       'Spaghetti Carbonara is a Roman classic — an elegant dish where the creaminess comes entirely from eggs and Parmesan cheese, with no cream involved. Crispy guanciale (or bacon) and a generous crack of black pepper complete this timeless Italian comfort food. Mastering the sauce temperature is the key to success.',
-    image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80',
+    image: '/images/recipes/carbonara.jpg',
     prepTime: '10 min',
     cookTime: '20 min',
     servings: 2,
@@ -558,7 +558,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A creamy comforting pasta dish with melted cheese sauce.',
     description:
       'Mac and Cheese is the ultimate American comfort food — elbow macaroni enveloped in a rich, velvety béchamel sauce loaded with sharp cheddar cheese, then baked until bubbly with a golden breadcrumb crust. This from-scratch version is infinitely better than the boxed variety and ready in under 40 minutes.',
-    image: 'https://images.unsplash.com/photo-1543339318-b43dc53e19b9?w=800&q=80',
+    image: '/images/recipes/mac-and-cheese.jpg',
     prepTime: '10 min',
     cookTime: '30 min',
     servings: 4,
