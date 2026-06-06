@@ -40,6 +40,16 @@ function HomePage() {
   const [showResults, setShowResults] = useState(false)
 
   const searchResults = showResults ? searchRecipes(query, continent, mealType, difficulty) : []
+  const classicRecipeIds = [
+    'jollof-rice',
+    'waakye',
+    'mac-and-cheese',
+    'arepas',
+    'feijoada',
+    'lamingtons',
+    'spaghetti-carbonara',
+    'fufu-light-soup',
+  ]
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault()
@@ -48,6 +58,9 @@ function HomePage() {
 
   const featured = recipes.slice(0, 3)
   const trending = recipes.slice(3, 6)
+  const globalClassics = classicRecipeIds
+    .map((id) => recipes.find((recipe) => recipe.id === id))
+    .filter((recipe): recipe is (typeof recipes)[number] => Boolean(recipe))
 
   return (
     <>
@@ -181,6 +194,26 @@ function HomePage() {
             {continents.map((c, i) => (
               <div key={c.slug} className={`fade-in fade-in-delay-${i + 1}`}>
                 <ContinentCard {...c} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Global Classics ──────────────────────────────────────────────── */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <span className="inline-block bg-orange-100 text-orange-700 text-xs font-bold px-3 py-1 rounded-full mb-3 uppercase tracking-wider">Global Classics</span>
+            <h2 className="text-3xl sm:text-4xl font-black text-stone-800 mb-2">Iconic Dishes in Their Right Place</h2>
+            <p className="text-stone-500 max-w-2xl mx-auto">
+              Browse the featured classics by their home regions, from Ghanaian jollof, waakye, and fufu to Italian carbonara, Brazilian feijoada, arepas, mac and cheese, and lamingtons.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {globalClassics.map((r, i) => (
+              <div key={r.id} className={`fade-in fade-in-delay-${(i % 4) + 1}`}>
+                <RecipeCard recipe={r} />
               </div>
             ))}
           </div>
