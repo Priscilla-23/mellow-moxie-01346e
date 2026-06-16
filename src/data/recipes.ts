@@ -37,7 +37,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A rich and flavourful tomato-based rice dish loved across West Africa.',
     description:
       'Jollof Rice is one of the most iconic dishes in West Africa. This Ghanaian version features long-grain rice slow-cooked in a vibrant tomato and pepper base, infused with warming spices and rich stock. It is a centrepiece dish served at celebrations, family gatherings, and everyday meals alike.',
-    image: 'https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&q=80',
+    image: '/images/recipes/jollof.jpg',
     prepTime: '20 min',
     cookTime: '45 min',
     servings: 4,
@@ -86,7 +86,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A traditional Ghanaian rice and beans dish often served with stew, spaghetti, and side toppings.',
     description:
       'Waakye (pronounced "waa-che") is a beloved Ghanaian street food made by cooking rice and black-eyed beans together with dried millet or sorghum leaves, which give the dish its signature reddish-brown colour. Sold at roadside stalls from the early morning, it is a comforting, nutritious dish served with an array of accompaniments.',
-    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80',
+    image: '/images/recipes/waakye.jpg',
     prepTime: '10 min',
     cookTime: '60 min',
     servings: 4,
@@ -126,7 +126,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A comforting dish made with pounded cassava and plantain served with a spicy tomato-based soup.',
     description:
       'Fufu is a smooth, stretchy dough made by pounding boiled cassava and unripe plantain together until elastic. It is served with Light Soup — a bright, peppery tomato broth loaded with meat or fish. This is one of Ghana\'s most beloved traditional meals, eaten by hand and savoured slowly.',
-    image: 'https://images.unsplash.com/photo-1547592180-85f173990554?w=800&q=80',
+    image: '/images/recipes/fufu.jpg',
     prepTime: '30 min',
     cookTime: '60 min',
     servings: 4,
@@ -317,7 +317,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A creamy pasta dish made with eggs, cheese, and crispy bacon.',
     description:
       'Spaghetti Carbonara is a Roman classic — an elegant dish where the creaminess comes entirely from eggs and Parmesan cheese, with no cream involved. Crispy guanciale (or bacon) and a generous crack of black pepper complete this timeless Italian comfort food. Mastering the sauce temperature is the key to success.',
-    image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80',
+    image: '/images/recipes/carbonara.jpg',
     prepTime: '10 min',
     cookTime: '20 min',
     servings: 2,
@@ -558,7 +558,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A creamy comforting pasta dish with melted cheese sauce.',
     description:
       'Mac and Cheese is the ultimate American comfort food — elbow macaroni enveloped in a rich, velvety béchamel sauce loaded with sharp cheddar cheese, then baked until bubbly with a golden breadcrumb crust. This from-scratch version is infinitely better than the boxed variety and ready in under 40 minutes.',
-    image: 'https://images.unsplash.com/photo-1543339318-b43dc53e19b9?w=800&q=80',
+    image: '/images/recipes/mac-and-cheese.jpg',
     prepTime: '10 min',
     cookTime: '30 min',
     servings: 4,
@@ -657,7 +657,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A hearty black bean stew with meat and rich flavour.',
     description:
       'Feijoada is Brazil\'s national dish — a deeply flavourful black bean stew slow-cooked with an assortment of pork and beef cuts, sausages, and smoked meats. It is traditionally served on Wednesdays and Saturdays in Rio de Janeiro, accompanied by white rice, farofa (toasted cassava flour), collard greens, and orange slices. A true labour of love.',
-    image: 'https://images.unsplash.com/photo-1546805973-a00f3e9bfeac?w=800&q=80',
+    image: '/images/recipes/feijoada.jpg',
     prepTime: '20 min',
     cookTime: '120 min',
     servings: 6,
@@ -705,7 +705,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'A cornmeal flatbread that can be grilled, baked, or stuffed.',
     description:
       'Arepas are a cornerstone of Colombian and Venezuelan cuisine — thick, golden cornmeal rounds that can be grilled, baked, or fried. They are eaten at any time of day: plain with butter and cheese for breakfast, stuffed with avocado, black beans, and shredded chicken for lunch. Every family has their own beloved arepas recipe.',
-    image: 'https://images.unsplash.com/photo-1599040695458-4e176c55217c?w=800&q=80',
+    image: '/images/recipes/arepas.jpg',
     prepTime: '15 min',
     cookTime: '20 min',
     servings: 6,
@@ -842,7 +842,7 @@ export const recipes: Recipe[] = [
     shortDescription: 'Soft sponge cake squares coated in chocolate and coconut.',
     description:
       'Lamingtons are Australia\'s most beloved baked treat — cubes of fluffy sponge cake dipped in a rich chocolate icing and rolled in desiccated coconut. They are found at every school fete, bakery, and afternoon tea table across Australia. Some versions are also filled with jam and cream for an extra indulgent treat.',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+    image: '/images/recipes/lamingtons.webp',
     prepTime: '40 min',
     cookTime: '25 min',
     servings: 16,
@@ -889,7 +889,7 @@ export const continents = [
     name: 'Africa',
     slug: 'africa',
     description: 'Discover the bold, vibrant flavours of the African continent — from the spiced stews of West Africa to the aromatic dishes of North and East Africa.',
-    image: 'https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80',
+    image: '/images/recipes/waakye.jpg',
     colour: 'from-orange-600 to-red-700',
   },
   {
@@ -917,14 +917,14 @@ export const continents = [
     name: 'South America',
     slug: 'south-america',
     description: 'Savour the passionate, hearty flavours of South America — from Argentine empanadas to Brazilian feijoada.',
-    image: 'https://images.unsplash.com/photo-1599040695458-4e176c55217c?w=800&q=80',
+    image: '/images/recipes/arepas.jpg',
     colour: 'from-green-600 to-emerald-700',
   },
   {
     name: 'Oceania',
     slug: 'oceania',
     description: 'Taste the sunshine-filled cuisine of Oceania — from classic Australian meat pies to pavlova and lamingtons.',
-    image: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=80',
+    image: '/images/recipes/lamingtons.webp',
     colour: 'from-teal-600 to-cyan-700',
   },
 ]
